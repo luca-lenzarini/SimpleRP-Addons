@@ -1,0 +1,39 @@
+{
+  "Source": "addons/simplerp_core/simplerp_core.dxaddon",
+  "Job": "68ef476db62b4cbc81753fb4e85be19f",
+  "Outputs": {
+    "addons/simplerp_core/simplerp_core.dxaddon_c": {
+      "Size": 1051,
+      "Time": 639337748436589370,
+      "Hash": "707771f6d37b6534"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "e:/s\u0026box addons/simplerp_core/assets/addons/simplerp_core/simplerp_core.dxaddon",
+      "Exists": true,
+      "Checksum": 3315764426,
+      "Size": 655,
+      "Time": 639337748432902162
+    },
+    {
+      "Path": "e:/s\u0026box addons/simplerp_core/assets/addons/simplerp_core/simplerp_core.dxaddon_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.05
+}

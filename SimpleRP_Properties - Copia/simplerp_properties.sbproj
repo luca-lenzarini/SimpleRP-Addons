@@ -1,0 +1,25 @@
+{
+  "Title": "[SimpleRP] Private Properties",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "simplerp_properties",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "ParentPackage": "dxura.rp",
+    "GameNetworkType": "Multiplayer",
+    "StartupScene": "scenes/main_menu.scene",
+    "WorkshopTags": [],
+    "WorkshopId": 3863154407
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "AddonId": "188d34bc-c7dd-48aa-8582-ac8331013c55",
+  "Name": "SimpleRP Properties",
+  "Description": "Gerenciamento de imóveis e portas do SimpleRP",
+  "InjectInEditor": true,
+  "GlobalBaseConfig": "{}",
+  "Contents": [
+    {
+      "Id": "97abc6d9-f447-4aa3-8e73-3c6e024689b9",
+      "Name": "Imóveis e portas",
+      "Type": 2,
+      "Description": "Administre o mapa com /imovel. Reembolso em 0 mantém a compra nativa.",
+      "PrimaryReference": "SimpleRPPropertiesSystem",
+      "BaseConfig": "{\"RefundPercent\":0,\"MaxDoorsPerProperty\":16,\"ShowName\":true,\"LockRestrictedOnLoad\":true,\"MapKey\":\"\",\"AdminSteamIds\":[]}"
+    }
+  ],
+  "Permissions": [
+    {
+      "Id": "fe85b95c-4d7d-486f-a628-035e0f4c322f",
+      "Identifier": "manage",
+      "Name": "Administrar imóveis",
+      "Description": "Editar e excluir imóveis no mapa",
+      "Category": "SimpleRP"
+    }
+  ],
+  "Suggestions": {
+    "Jobs": [],
+    "Content": [],
+    "MarketItems": []
+  }
+}
