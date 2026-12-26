@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+  </Configurations>
+  <Folder Name="/Tools/">
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/AnimGraph/Code/animgraph.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/AnimGraph/UnitTests/animgraph.unittest.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/MovieMaker/UnitTests/moviemaker.unittest.csproj" />
+    <Project Path="D:/SteamLibrary/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
+  </Folder>
+</Solution>
