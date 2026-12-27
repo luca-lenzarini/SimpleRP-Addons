@@ -1,0 +1,82 @@
+{
+  "simple.doors.access": {
+    "en": "Door access",
+    "pt-br": "Acesso da porta"
+  },
+  "simple.doors.cancel": {
+    "en": "Cancel",
+    "pt-br": "Cancelar"
+  },
+  "simple.doors.configure": {
+    "en": "Manage door",
+    "pt-br": "Gerenciar porta"
+  },
+  "simple.doors.disabled": {
+    "en": "Disabled",
+    "pt-br": "Desabilitada"
+  },
+  "simple.doors.enabled": {
+    "en": "Enabled",
+    "pt-br": "Habilitada"
+  },
+  "simple.doors.group-title": {
+    "en": "Group",
+    "pt-br": "Grupo"
+  },
+  "simple.doors.job-title": {
+    "en": "Job",
+    "pt-br": "Profissão"
+  },
+  "simple.doors.no-group": {
+    "en": "No group",
+    "pt-br": "Nenhum grupo"
+  },
+  "simple.doors.no-job": {
+    "en": "No job",
+    "pt-br": "Nenhuma profissão"
+  },
+  "simple.doors.no-owner": {
+    "en": "No owner",
+    "pt-br": "Sem proprietário"
+  },
+  "simple.doors.owner": {
+    "en": "Owner",
+    "pt-br": "Proprietário"
+  },
+  "simple.doors.price": {
+    "en": "Price",
+    "pt-br": "Preço"
+  },
+  "simple.doors.reference-unavailable": {
+    "en": "Current reference unavailable",
+    "pt-br": "Referência atual indisponível"
+  },
+  "simple.doors.save": {
+    "en": "Save changes",
+    "pt-br": "Salvar alterações"
+  },
+  "simple.doors.status-chat-unavailable": {
+    "en": "DXRP chat unavailable. Changes were not sent.",
+    "pt-br": "Chat do DXRP indisponível. Não foi enviado."
+  },
+  "simple.doors.status-exclusive": {
+    "en": "Choose either a group or a job before saving.",
+    "pt-br": "Escolha um grupo ou uma profissão antes de salvar."
+  },
+  "simple.doors.status-invalid": {
+    "en": "Choose a valid reference before saving.",
+    "pt-br": "Escolha uma referência válida antes de salvar."
+  },
+  "simple.doors.status-occupied": {
+    "en": "Occupied door: owner and price are preserved.",
+    "pt-br": "Porta ocupada: proprietário e preço são preservados."
+  },
+  "simple.doors.status-restricted": {
+    "en": "Job/group doors cannot be purchased.",
+    "pt-br": "Portas de cargo/grupo não podem ser compradas."
+  },
+  "simple.doors.tradeable": {
+    "en": "Available for purchase",
+    "pt-br": "Disponível para compra"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "AddonId": "188d34bc-c7dd-48aa-8582-ac8331013c55",
+  "Name": "[DXRP] Simple Doors",
+  "Description": "Manage door access, job restrictions and purchase availability directly in-game.",
+  "InjectInEditor": true,
+  "GlobalBaseConfig": "{}",
+  "Contents": [
+    {
+      "Id": "97abc6d9-f447-4aa3-8e73-3c6e024689b9",
+      "Name": "Door Management System",
+      "Type": 2,
+      "Description": "Look at a door and press R to manage job and group access, purchase availability and persistent door settings.",
+      "PrimaryReference": "SimpleDoorSystem",
+      "BaseConfig": "{\"MapKey\":\"\"}"
+    }
+  ],
+  "Permissions": [
+    {
+      "Id": "fe85b95c-4d7d-486f-a628-035e0f4c322f",
+      "Identifier": "manage",
+      "Name": "Manage Doors",
+      "Description": "Allows players to open the door management panel and modify door access and purchase availability.",
+      "Category": "Simple Doors"
+    }
+  ],
+  "Suggestions": {
+    "Jobs": [],
+    "Content": [],
+    "MarketItems": []
+  }
+}

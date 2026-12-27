@@ -1,0 +1,122 @@
+{
+  "simple.doors.properties.configure": {
+    "en": "Manage door",
+    "pt-br": "Gerenciar porta"
+  },
+  "simple.doors.properties.access": {
+    "en": "Door access",
+    "pt-br": "Acesso da porta"
+  },
+  "simple.doors.properties.tradeable": {
+    "en": "Available for purchase",
+    "pt-br": "Disponível para compra"
+  },
+  "simple.doors.properties.enabled": {
+    "en": "Enabled",
+    "pt-br": "Habilitada"
+  },
+  "simple.doors.properties.disabled": {
+    "en": "Disabled",
+    "pt-br": "Desabilitada"
+  },
+  "simple.doors.properties.save": {
+    "en": "Save changes",
+    "pt-br": "Salvar alterações"
+  },
+  "simple.doors.properties.cancel": {
+    "en": "Cancel",
+    "pt-br": "Cancelar"
+  },
+  "simple.doors.properties.owner": {
+    "en": "Owner",
+    "pt-br": "Proprietário"
+  },
+  "simple.doors.properties.price": {
+    "en": "Price",
+    "pt-br": "Preço"
+  },
+  "simple.doors.properties.current-access": {
+    "en": "Current access:",
+    "pt-br": "Acesso atual:"
+  },
+  "simple.doors.properties.no-owner": {
+    "en": "No owner",
+    "pt-br": "Sem proprietário"
+  },
+  "simple.doors.properties.unrestricted": {
+    "en": "Unrestricted",
+    "pt-br": "Sem restrição"
+  },
+  "simple.doors.properties.unrestricted-choice": {
+    "en": "No job/group restriction",
+    "pt-br": "Sem restrição de cargo/grupo"
+  },
+  "simple.doors.properties.group-choice": {
+    "en": "Group ·",
+    "pt-br": "Grupo ·"
+  },
+  "simple.doors.properties.job-choice": {
+    "en": "Job ·",
+    "pt-br": "Cargo ·"
+  },
+  "simple.doors.properties.group-name": {
+    "en": "Group:",
+    "pt-br": "Grupo:"
+  },
+  "simple.doors.properties.job-name": {
+    "en": "Job:",
+    "pt-br": "Cargo:"
+  },
+  "simple.doors.properties.group-unavailable": {
+    "en": "Group unavailable",
+    "pt-br": "Grupo indisponível"
+  },
+  "simple.doors.properties.job-unavailable": {
+    "en": "Job unavailable",
+    "pt-br": "Cargo indisponível"
+  },
+  "simple.doors.properties.reference-unavailable": {
+    "en": "Current reference unavailable",
+    "pt-br": "Referência atual indisponível"
+  },
+  "simple.doors.properties.status-occupied": {
+    "en": "Occupied door: owner and price are preserved.",
+    "pt-br": "Porta ocupada: proprietário e preço são preservados."
+  },
+  "simple.doors.properties.status-invalid": {
+    "en": "Choose a valid reference before saving.",
+    "pt-br": "Escolha uma referência válida antes de salvar."
+  },
+  "simple.doors.properties.status-restricted": {
+    "en": "Job/group doors cannot be purchased.",
+    "pt-br": "Portas de cargo/grupo não podem ser compradas."
+  },
+  "simple.doors.properties.status-native": {
+    "en": "Price and owner remain under DXRP control.",
+    "pt-br": "Preço e proprietário permanecem sob controle do DXRP."
+  },
+  "simple.doors.properties.status-chat-unavailable": {
+    "en": "DXRP chat unavailable. Changes were not sent.",
+    "pt-br": "Chat do DXRP indisponível. Não foi enviado."
+  },
+  "simple.doors.properties.group-title": {
+    "en": "Group",
+    "pt-br": "Grupo"
+  },
+  "simple.doors.properties.job-title": {
+    "en": "Job",
+    "pt-br": "Profissão"
+  },
+  "simple.doors.properties.no-group": {
+    "en": "No group",
+    "pt-br": "Nenhum grupo"
+  },
+  "simple.doors.properties.no-job": {
+    "en": "No job",
+    "pt-br": "Nenhuma profissão"
+  },
+  "simple.doors.properties.status-exclusive": {
+    "en": "Choose either a group or a job before saving.",
+    "pt-br": "Escolha um grupo ou uma profissão antes de salvar."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "Source": "localization/simples_doors.lang",
+  "Job": "8d1a0a0bbf37489facd8031570ecdd6e",
+  "Outputs": {
+    "localization/simples_doors.lang_c": {
+      "Size": 3478,
+      "Time": 639340086696325224,
+      "Hash": "f2d7a8f4aa6beac9"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "e:/s\u0026box addons/simple_doors/assets/localization/simples_doors.lang",
+      "Exists": true,
+      "Checksum": 1232474281,
+      "Size": 3614,
+      "Time": 639340070143136846
+    },
+    {
+      "Path": "e:/s\u0026box addons/simple_doors/assets/localization/simples_doors.lang_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.04
+}
