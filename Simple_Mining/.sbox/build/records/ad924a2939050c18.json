@@ -1,0 +1,57 @@
+{
+  "Source": "simple_mining/models/pickaxe/pickaxe.vmdl",
+  "Job": "af99f5add0524aeb98a3fefc33c0ebbd",
+  "Outputs": {
+    "simple_mining/models/pickaxe/pickaxe.vmdl_c": {
+      "Size": 18273,
+      "Time": 639340251209993522,
+      "Hash": "f86b5b6a28fca8f6"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "e:/s\u0026box addons/simple_mining/assets/simple_mining/models/pickaxe/pickaxe.fbx",
+      "Exists": true,
+      "Checksum": 2042770421,
+      "Size": 28220,
+      "Time": 639340245593837609
+    },
+    {
+      "Path": "e:/s\u0026box addons/simple_mining/assets/simple_mining/models/pickaxe/pickaxe.vmdl",
+      "Exists": true,
+      "Checksum": 2183213654,
+      "Size": 1599,
+      "Time": 639340251206341845
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileModel",
+      "Data": 0,
+      "Name": "ModelDoc Compiler Version",
+      "Fingerprint": 5
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fulltangent": null,
+    "force_up_to_date_materials": null,
+    "skip_mesh_optimization": null
+  },
+  "Prerequisites": [
+    {
+      "File": "D:\\SteamLibrary\\steamapps\\common\\sbox\\core\\materials\\default.vmat_c",
+      "Hash": "c2ae45b1949cf690",
+      "Output": "materials/default.vmat_c",
+      "OrderOnly": true
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.03
+}

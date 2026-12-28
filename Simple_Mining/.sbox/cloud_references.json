@@ -1,0 +1,21 @@
+{
+  "E:/S&box Addons/Simple_Mining/Assets/addons/simple_mining/simple_mining.dxaddon": {
+    "WriteTime": "2026-12-28T04:13:20.652399Z",
+    "Length": 2038,
+    "Packages": []
+  },
+  "E:/S&box Addons/Simple_Mining/Assets/simple_mining/entities/silver_ore.prefab": {
+    "WriteTime": "2026-12-28T04:09:08.8907853Z",
+    "Length": 2419,
+    "Packages": [
+      "keepitdev.silverore#154686"
+    ]
+  },
+  "E:/S&box Addons/Simple_Mining/Assets/simple_mining/equipment/w_pickaxe.prefab": {
+    "WriteTime": "2026-12-28T04:15:44.2396167Z",
+    "Length": 4613,
+    "Packages": [
+      "keepitdev.ironpickaxe#154721"
+    ]
+  }
+}

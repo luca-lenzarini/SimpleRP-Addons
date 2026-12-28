@@ -57,7 +57,7 @@ public sealed class SimpleDoorsSetting
             entry.Key = f[0]; entry.Mode = f[1]; entry.Access = f[2]; entry.Tradeable = f[3] == "1";
             result.Add( entry );
         }
-        if ( lines[lines.Length-1] != "FIM|" + result.Count ) throw new Exception( "Arquivo incompleto." );
+        if ( lines[lines.Length-1] != "END|" + result.Count ) throw new Exception( "Arquivo incompleto." );
         return result;
     }
 
@@ -214,7 +214,7 @@ public sealed class SimpleDoorSystem : BaseSystem, IGameEvents
     {
         string data = "SRP2|" + map + "\n";
         foreach ( var entry in list ) data += entry.Line() + "\n";
-        return data + "FIM|" + list.Count;
+        return data + "END|" + list.Count;
     }
 
     private void LoadMap( string id )

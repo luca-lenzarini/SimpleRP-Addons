@@ -1,0 +1,39 @@
+{
+  "Source": "simple_mining/entities/silver_ore.prefab",
+  "Job": "3de4deaa713c44c893c995ffefcf0ac4",
+  "Outputs": {
+    "simple_mining/entities/silver_ore.prefab_c": {
+      "Size": 2186,
+      "Time": 639340277488928475,
+      "Hash": "71d04f0f8a6df86b"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "E:/S\u0026box Addons/Simple_Mining/Assets/simple_mining/entities/silver_ore.prefab",
+      "Exists": true,
+      "Checksum": 1420491231,
+      "Size": 2419,
+      "Time": 639340277488907853
+    },
+    {
+      "Path": "e:/s\u0026box addons/simple_mining/assets/simple_mining/entities/silver_ore.prefab_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

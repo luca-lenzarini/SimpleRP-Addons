@@ -1,0 +1,65 @@
+{
+  "AddonId": "ce296266-a374-44a5-a8a3-4da33f77bdcd",
+  "Name": "[DXRP] Simple Mining",
+  "Description": "Prototype: equip a pickaxe, break a test rock, receive cash and wait for respawn.",
+  "InjectInEditor": true,
+  "GlobalBaseConfig": "{}",
+  "Contents": [
+    {
+      "Id": "abb66185-7d91-4220-b7fb-1aab435b371c",
+      "Name": "Mining System",
+      "Type": 2,
+      "Description": "Host-authoritative test mining loop.",
+      "PrimaryReference": "SimpleMiningSystem",
+      "BaseConfig": "{\"AllowNativePryBar\":false,\"JobTag\":\"Mining\"}"
+    },
+    {
+      "Id": "54c829a8-1d55-4779-b8b5-da589c3d81df",
+      "Name": "Pickaxe (Prototype)",
+      "Type": 1,
+      "Description": "Test mining equipment. Temporary crowbar model.",
+      "PrimaryReference": "simple_mining/equipment/w_pickaxe.prefab",
+      "SecondaryReference": "gameplay/equipment/job/pry_bar/vm_pry_bar.prefab",
+      "Grouping": "Melee",
+      "IconPath": null,
+      "WorldModelPath": "models/mining/pickaxe/models/pickaxe.vmdl_c",
+      "WorldModelScale": 1,
+      "BaseConfig": "{}"
+    }
+  ],
+  "Permissions": [
+    {
+      "Id": "f561a6a6-3ead-4f0d-9d71-f56169c76447",
+      "Identifier": "manage",
+      "Name": "Place test rock",
+      "Description": "Place or move the temporary mining rock.",
+      "Category": "Simple Mining"
+    }
+  ],
+  "Suggestions": {
+    "Jobs": [
+      {
+        "Key": "miner",
+        "Name": "Minerador",
+        "JobGroup": "Civis",
+        "Description": "Extraia minérios e comercialize os recursos coletados.",
+        "Color": 16753920,
+        "Model": "",
+        "Clothes": [],
+        "JobTags": ["Mining"],
+        "Salary": 25,
+        "Health": 100,
+        "MaxCount": 4,
+        "Selectable": true,
+        "Demotable": true,
+        "VoteRequired": false,
+        "IncludeDefaultEquipment": true,
+        "Equipment": [
+          "54c829a8-1d55-4779-b8b5-da589c3d81df"
+        ]
+      }
+    ],
+    "Content": [],
+    "MarketItems": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "Source": "simple_mining/equipment/w_pickaxe.prefab",
+  "Job": "10a454c069984955aafeb5a789b0fc8c",
+  "Outputs": {
+    "simple_mining/equipment/w_pickaxe.prefab_c": {
+      "Size": 3712,
+      "Time": 639340261935962442,
+      "Hash": "33799856862d4413"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "E:/S\u0026box Addons/Simple_Mining/Assets/simple_mining/equipment/w_pickaxe.prefab",
+      "Exists": true,
+      "Checksum": 1551420214,
+      "Size": 4613,
+      "Time": 639340281442396167
+    },
+    {
+      "Path": "e:/s\u0026box addons/simple_mining/assets/simple_mining/equipment/w_pickaxe.prefab_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

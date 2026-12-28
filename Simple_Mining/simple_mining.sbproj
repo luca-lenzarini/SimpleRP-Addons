@@ -1,0 +1,24 @@
+{
+  "Title": "[DXRP] Simple Mining",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "simple_mining",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "GameNetworkType": "Multiplayer",
+    "StartupScene": "scenes/main_menu.scene",
+    "ParentPackage": "dxura.rp",
+    "WorkshopTags": []
+  }
+}

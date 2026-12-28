@@ -1,0 +1,77 @@
+{
+  "LocalAssetBrowser.History": {
+    "Value": "[\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\entities\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\entities\u0022]",
+    "Timeout": 1801022902,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.HistoryIdx": {
+    "Value": "20",
+    "Timeout": 1801022902,
+    "DeleteAt": 0
+  },
+  "scenes/main_menu.scene.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1801023451,
+    "DeleteAt": 0
+  },
+  "SceneView.Viewport0.Settings": {
+    "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
+    "Timeout": 1801023688,
+    "DeleteAt": 0
+  },
+  "simple_mining/equipment/w_pickaxe.prefab.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u0022-77.5993729,-14.6449404,27.5324059\u0022,\u0022CameraRotation\u0022:\u0022-0.000622733613,0.101922616,0.00607793452,0.994773626\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1801023688,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.History": {
+    "Value": "[\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\u0022]",
+    "Timeout": 1801022928,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.HistoryIdx": {
+    "Value": "1",
+    "Timeout": 1801022928,
+    "DeleteAt": 0
+  },
+  "editor.openscenes": {
+    "Value": "[\u0022scenes/main_menu.scene\u0022,\u0022simple_mining/equipment/w_pickaxe.prefab\u0022]",
+    "Timeout": 1801021787,
+    "DeleteAt": 0
+  },
+  "editor.activescene": {
+    "Value": "\u0022scenes/game.scene\u0022",
+    "Timeout": 1801021787,
+    "DeleteAt": 0
+  },
+  "scenes/game.scene.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1801023688,
+    "DeleteAt": 0
+  },
+  "simple_mining/entities/silver_ore.prefab.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u0022-83.3845825,-82.9096146,116.524864\u0022,\u0022CameraRotation\u0022:\u0022-0.137604013,0.341439128,0.347548276,0.862377286\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1801023688,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.ViewMode": {
+    "Value": "0",
+    "Timeout": 1801022930,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.ShowJunkFiles": {
+    "Value": "false",
+    "Timeout": 1801022930,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.HideNonAssets": {
+    "Value": "false",
+    "Timeout": 1801022930,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Model.ShowRecursiveFiles": {
+    "Value": "false",
+    "Timeout": 1801022930,
+    "DeleteAt": 0
+  }
+}
