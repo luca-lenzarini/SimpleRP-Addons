@@ -1,0 +1,714 @@
+{
+  "simple.delivery.job.drug-courier.name": {
+    "en": "Drug Courier",
+    "pt-br": "Entregador de Drogas"
+  },
+  "simple.delivery.help.delivery": {
+    "en": "Use the point in front of you. /delivery cargo | /delivery status | /delivery cancel [destination]",
+    "pt-br": "Use o ponto que está à sua frente. /delivery cargo | /delivery status | /delivery cancel [destino]"
+  },
+  "simple.delivery.help.admin": {
+    "en": "/deliverypoint <depot|destination|destination-at|link|list|reward|remove|remove-depot|buyer|remove-buyer>",
+    "pt-br": "/deliverypoint <depot|destination|destination-at|link|list|reward|remove|remove-depot|buyer|remove-buyer>"
+  },
+  "simple.delivery.help.editor": {
+    "en": "Edit nearby delivery points through the [R] menu.",
+    "pt-br": "Edite pontos próximos pelo painel de entregas [R]."
+  },
+  "simple.delivery.admin.depot-has-routes": {
+    "en": "Link the routes to another depot or remove the destinations before deleting this depot.",
+    "pt-br": "Vincule as rotas a outro depósito ou remova os destinos antes de apagar este depósito."
+  },
+  "simple.delivery.editor.route-linked": {
+    "en": "Linked · Unlink",
+    "pt-br": "Vinculada · Desvincular"
+  },
+  "simple.delivery.editor.route-unlinked": {
+    "en": "Unassigned · Link",
+    "pt-br": "Sem vínculo · Vincular"
+  },
+  "simple.delivery.admin.depot-route-usage": {
+    "en": "/deliverypoint destination-at <depot> | <destination> or /deliverypoint link <depot> | <destination>",
+    "pt-br": "/deliverypoint destination-at <depósito> | <destino> ou /deliverypoint link <depósito> | <destino>"
+  },
+  "simple.delivery.admin.depots-summary": {
+    "en": "Depots: {0} | Destinations: {1} | Page {2}/{3}",
+    "pt-br": "Depósitos: {0} | Destinos: {1} | Página {2}/{3}"
+  },
+  "simple.delivery.editor.access-invalid-name": {
+    "en": "A depot with that name already exists.",
+    "pt-br": "Já existe um depósito com esse nome."
+  },
+  "simple.delivery.hud.above": {
+    "en": "↑ {0} m above",
+    "pt-br": "↑ {0} m acima"
+  },
+  "simple.delivery.hud.below": {
+    "en": "↓ {0} m below",
+    "pt-br": "↓ {0} m abaixo"
+  },
+  "simple.delivery.system.unavailable": {
+    "en": "Simple Delivery System is unavailable in this mode. Check that it is enabled under Content in the DXRP portal.",
+    "pt-br": "Simple Delivery System indisponível neste modo. Confira se o sistema está habilitado em Content no portal do DXRP."
+  },
+  "simple.delivery.delivery.access-denied": {
+    "en": "Your job is not authorized to make deliveries from this depot.",
+    "pt-br": "Seu emprego não está autorizado a fazer entregas neste depósito."
+  },
+  "simple.delivery.delivery.pickup": {
+    "en": "Pick up a package at the depot.",
+    "pt-br": "Retire uma caixa no depósito de entregas."
+  },
+  "simple.delivery.delivery.destination": {
+    "en": "Destination: ",
+    "pt-br": "Destino: "
+  },
+  "simple.delivery.delivery.payment-pending": {
+    "en": "Payment pending.",
+    "pt-br": "Pagamento em processamento."
+  },
+  "simple.delivery.delivery.cancelled": {
+    "en": "Delivery to {0} canceled.",
+    "pt-br": "Entrega para {0} cancelada."
+  },
+  "simple.delivery.delivery.no-active-route": {
+    "en": "You have no active routes.",
+    "pt-br": "Você não tem rotas ativas."
+  },
+  "simple.delivery.delivery.cancel-which": {
+    "en": "Use /delivery cancel <destination> to choose a route. See /delivery status.",
+    "pt-br": "Use /delivery cancel <destino> para escolher uma rota. Consulte /delivery status."
+  },
+  "simple.delivery.delivery.route-not-active": {
+    "en": "You have no active route to this destination.",
+    "pt-br": "Nenhuma rota ativa para esse destino."
+  },
+  "simple.delivery.delivery.usage": {
+    "en": "Approach the point and press [E]. /delivery cargo | /delivery status | /delivery cancel [destination]",
+    "pt-br": "Aproxime-se do ponto e use [E]. /delivery cargo | /delivery status | /delivery cancel [destino]"
+  },
+  "simple.delivery.delivery.outside-vehicle": {
+    "en": "Exit your vehicle and use a configured delivery point.",
+    "pt-br": "Use um ponto de entrega configurado, fora do veículo."
+  },
+  "simple.delivery.delivery.wait": {
+    "en": "Wait for payment for your previous delivery.",
+    "pt-br": "Aguarde o pagamento da entrega anterior."
+  },
+  "simple.delivery.delivery.aim": {
+    "en": "Approach the point and look directly at it.",
+    "pt-br": "Aproxime-se e olhe diretamente para o ponto."
+  },
+  "simple.delivery.cargo.open-hint": {
+    "en": "Equip the Backpack and click to view your cargo.",
+    "pt-br": "Equipe a Backpack e clique para ver a carga."
+  },
+  "simple.delivery.bag.name": {
+    "en": "Backpack",
+    "pt-br": "Backpack"
+  },
+  "simple.delivery.cargo.bag-required": {
+    "en": "Equip the Backpack to pick up or hand in cargo.",
+    "pt-br": "Equipe a Backpack para coletar ou entregar a carga."
+  },
+  "simple.delivery.cargo.over-max-capacity": {
+    "en": "Cargo exceeds the largest backpack capacity",
+    "pt-br": "Carga acima da capacidade da maior mochila"
+  },
+  "simple.delivery.cargo.requires-bag": {
+    "en": "Requires Backpack {0}",
+    "pt-br": "Requer Backpack {0}"
+  },
+  "simple.delivery.cargo.capacity": {
+    "en": "{0}/{1} units",
+    "pt-br": "{0}/{1} unidades"
+  },
+  "simple.delivery.cargo.title": {
+    "en": "Delivery cargo",
+    "pt-br": "Carga de entrega"
+  },
+  "simple.delivery.cargo.box": {
+    "en": "Delivery box",
+    "pt-br": "Caixa de entrega"
+  },
+  "simple.delivery.cargo.empty": {
+    "en": "You have no delivery cargo.",
+    "pt-br": "Você está sem carga de entrega."
+  },
+  "simple.delivery.cargo.placeholder": {
+    "en": "E.g. Supplies: 2; Medical bag: 1",
+    "pt-br": "Ex.: Suprimentos: 2; Maleta: 1"
+  },
+  "simple.delivery.cargo.invalid": {
+    "en": "Use Item: quantity; Another item: quantity. Up to 8 distinct items with 1 to 99 units each.",
+    "pt-br": "Use Item: quantidade; Outro item: quantidade. Até 8 itens distintos, com 1 a 99 unidades cada."
+  },
+  "simple.delivery.delivery.inactive": {
+    "en": "This recipient is inactive.",
+    "pt-br": "Este recebedor está inativo."
+  },
+  "simple.delivery.delivery.pickup-first": {
+    "en": "Pick up a package at the depot first.",
+    "pt-br": "Retire uma caixa no depósito primeiro."
+  },
+  "simple.delivery.delivery.payment-unconfirmed": {
+    "en": "Could not confirm payment. Contact staff.",
+    "pt-br": "Não foi possível confirmar o pagamento. Consulte a equipe."
+  },
+  "simple.delivery.delivery.changed": {
+    "en": "The route to {0} changed and was canceled.",
+    "pt-br": "A rota para {0} foi alterada e cancelada."
+  },
+  "simple.delivery.reward.custom": {
+    "en": " (custom)",
+    "pt-br": " (personalizada)"
+  },
+  "simple.delivery.reward.default": {
+    "en": " (default)",
+    "pt-br": " (padrão)"
+  },
+  "simple.delivery.point.npc-inactive": {
+    "en": "NPC disabled",
+    "pt-br": "NPC desativado"
+  },
+  "simple.delivery.point.npc-unavailable": {
+    "en": "NPC unavailable",
+    "pt-br": "NPC indisponível"
+  },
+  "simple.delivery.point.depot-missing": {
+    "en": "depot not set",
+    "pt-br": "depósito não cadastrado"
+  },
+  "simple.delivery.point.depot-unavailable": {
+    "en": "depot unavailable on this map",
+    "pt-br": "depósito indisponível no mapa"
+  },
+  "simple.delivery.point.too-close": {
+    "en": "too close to the depot",
+    "pt-br": "muito perto do depósito"
+  },
+  "simple.delivery.point.inactive-suffix": {
+    "en": " (inactive)",
+    "pt-br": " (inativo)"
+  },
+  "simple.delivery.admin.approach": {
+    "en": "Move closer and look at the point you want to edit.",
+    "pt-br": "Aproxime-se e olhe para o ponto que quer editar."
+  },
+  "simple.delivery.admin.route-changed": {
+    "en": "The route has changed. Reopen the editor.",
+    "pt-br": "A rota foi alterada. Abra o painel novamente."
+  },
+  "simple.delivery.admin.point-changed": {
+    "en": "The point has changed. Reopen the editor.",
+    "pt-br": "O ponto foi alterado. Abra o painel novamente."
+  },
+  "simple.delivery.admin.invalid-edit": {
+    "en": "Enter a unique name of 1 to 40 characters and select valid options.",
+    "pt-br": "Use um nome único de 1 a 40 caracteres e seleções válidas."
+  },
+  "simple.delivery.admin.map-unavailable": {
+    "en": "The delivery map is not ready. Check the server log.",
+    "pt-br": "O mapa de entregas ainda não está disponível. Confira o log do servidor."
+  },
+  "simple.delivery.admin.point-missing": {
+    "en": "Point not found.",
+    "pt-br": "Ponto não encontrado."
+  },
+  "simple.delivery.admin.place-limit": {
+    "en": "Exit your vehicle or remove an existing point if the list is full.",
+    "pt-br": "Saia do veículo ou libere espaço na lista de pontos."
+  },
+  "simple.delivery.admin.place-ground": {
+    "en": "Aim at an open, flat spot on the ground.",
+    "pt-br": "Mire no chão livre e plano onde quer colocar o ponto."
+  },
+  "simple.delivery.admin.name-length": {
+    "en": "Enter a name of 1 to 40 characters.",
+    "pt-br": "Use um nome de 1 a 40 caracteres."
+  },
+  "simple.delivery.admin.next-page": {
+    "en": "Next page: /deliverypoint list ",
+    "pt-br": "Próxima página: /deliverypoint list "
+  },
+  "simple.delivery.admin.reward-usage": {
+    "en": "/deliverypoint reward <amount|default> <name>",
+    "pt-br": "/deliverypoint reward <valor|default> <nome>"
+  },
+  "simple.delivery.admin.destination-missing": {
+    "en": "Destination not found.",
+    "pt-br": "Destino não encontrado."
+  },
+  "simple.delivery.admin.reward-save-failed": {
+    "en": "Could not save the reward. Check the server log.",
+    "pt-br": "Não foi possível salvar a recompensa. Consulte o log do servidor."
+  },
+  "simple.delivery.admin.point-save-failed": {
+    "en": "Could not save the point. Check the server log.",
+    "pt-br": "Não foi possível salvar o ponto. Consulte o log do servidor."
+  },
+  "simple.delivery.admin.point-removed": {
+    "en": "Point removed: ",
+    "pt-br": "Ponto removido: "
+  },
+  "simple.delivery.admin.point-saved": {
+    "en": "Point saved: ",
+    "pt-br": "Ponto salvo: "
+  },
+  "simple.delivery.status.unset": {
+    "en": "not set",
+    "pt-br": "não cadastrado"
+  },
+  "simple.delivery.status.available-lower": {
+    "en": "available",
+    "pt-br": "disponível"
+  },
+  "simple.delivery.status.unavailable-map": {
+    "en": "unavailable on this map",
+    "pt-br": "indisponível no mapa"
+  },
+  "simple.delivery.status.available": {
+    "en": "Available",
+    "pt-br": "Disponível"
+  },
+  "simple.delivery.status.unavailable": {
+    "en": "Unavailable — ",
+    "pt-br": "Indisponível — "
+  },
+  "simple.delivery.hud.marker": {
+    "en": "▼ Delivery",
+    "pt-br": "▼ Entrega"
+  },
+  "simple.delivery.hud.choose-route": {
+    "en": "Choose route",
+    "pt-br": "Escolher rota"
+  },
+  "simple.delivery.hud.depot-requires-job": {
+    "en": "Become a {0} to pick up cargo",
+    "pt-br": "Vire {0} para obter a carga"
+  },
+  "simple.delivery.hud.depot-requires-group": {
+    "en": "Join the {0} group to pick up cargo",
+    "pt-br": "Entre no grupo {0} para obter a carga"
+  },
+  "simple.delivery.hud.depot-restricted": {
+    "en": "This depot is unavailable",
+    "pt-br": "Este depósito está indisponível"
+  },
+  "simple.delivery.danger.label": {
+    "en": "Danger",
+    "pt-br": "Perigo"
+  },
+  "simple.delivery.danger.low": {
+    "en": "Low",
+    "pt-br": "Baixo"
+  },
+  "simple.delivery.danger.medium": {
+    "en": "Medium",
+    "pt-br": "Médio"
+  },
+  "simple.delivery.danger.high": {
+    "en": "High",
+    "pt-br": "Alto"
+  },
+  "simple.delivery.picker.title": {
+    "en": "Choose a route",
+    "pt-br": "Escolher rota"
+  },
+  "simple.delivery.picker.select": {
+    "en": "Pick up",
+    "pt-br": "Coletar"
+  },
+  "simple.delivery.picker.view-cargo": {
+    "en": "View cargo",
+    "pt-br": "Ver carga"
+  },
+  "simple.delivery.picker.back": {
+    "en": "Back to routes",
+    "pt-br": "Voltar às rotas"
+  },
+  "simple.delivery.picker.no-routes": {
+    "en": "No available routes fit in the remaining bag space at this depot.",
+    "pt-br": "Nenhuma rota disponível neste depósito cabe no espaço restante da bolsa."
+  },
+  "simple.delivery.picker.free-slots": {
+    "en": "Free bag slots: {0}",
+    "pt-br": "Espaços livres na bolsa: {0}"
+  },
+  "simple.delivery.picker.capacity-after": {
+    "en": "After pickup: {0}/{1}",
+    "pt-br": "Após coletar: {0}/{1}"
+  },
+  "simple.delivery.cargo.not-enough-slots": {
+    "en": "There is not enough space in your bag for this cargo.",
+    "pt-br": "Não há espaço suficiente na bolsa para essa carga."
+  },
+  "simple.delivery.picker.route-details": {
+    "en": "{0} m straight-line distance · ${1} · Danger: {2}",
+    "pt-br": "{0} m em linha reta · ${1} · Perigo: {2}"
+  },
+  "simple.delivery.picker.route-changed": {
+    "en": "The route changed or became unavailable. Open the route picker again.",
+    "pt-br": "A rota mudou ou ficou indisponível. Abra o seletor novamente."
+  },
+  "simple.delivery.hud.deliver-cargo": {
+    "en": "Deliver cargo",
+    "pt-br": "Entregar carga"
+  },
+  "simple.delivery.hud.equip-bag": {
+    "en": "Equip the Backpack",
+    "pt-br": "Equipe a Backpack"
+  },
+  "simple.delivery.editor.manage": {
+    "en": "Manage point",
+    "pt-br": "Configurar ponto"
+  },
+  "simple.delivery.editor.name": {
+    "en": "Name",
+    "pt-br": "Nome"
+  },
+  "simple.delivery.editor.name-placeholder": {
+    "en": "Point name",
+    "pt-br": "Nome do ponto"
+  },
+  "simple.delivery.editor.tab-details": {
+    "en": "Details",
+    "pt-br": "Detalhes"
+  },
+  "simple.delivery.editor.tab-access": {
+    "en": "Access",
+    "pt-br": "Acesso"
+  },
+  "simple.delivery.editor.tab-routes": {
+    "en": "Routes",
+    "pt-br": "Rotas"
+  },
+  "simple.delivery.editor.access-title": {
+    "en": "Who can make deliveries",
+    "pt-br": "Quem pode fazer entregas"
+  },
+  "simple.delivery.editor.access-job": {
+    "en": "Job",
+    "pt-br": "Emprego"
+  },
+  "simple.delivery.editor.access-group": {
+    "en": "Job group",
+    "pt-br": "Grupo de empregos"
+  },
+  "simple.delivery.editor.access-none": {
+    "en": "None",
+    "pt-br": "Nenhum"
+  },
+  "simple.delivery.editor.access-missing": {
+    "en": "Selection unavailable",
+    "pt-br": "Seleção indisponível"
+  },
+  "simple.delivery.editor.access-invalid": {
+    "en": "Choose a job or job group that exists in this game mode.",
+    "pt-br": "Escolha um emprego ou grupo existente no modo."
+  },
+  "simple.delivery.editor.tab-appearance": {
+    "en": "Appearance",
+    "pt-br": "Aparência"
+  },
+  "simple.delivery.editor.rotate-preview": {
+    "en": "Drag to rotate",
+    "pt-br": "Arraste para girar"
+  },
+  "simple.delivery.editor.preview-unavailable": {
+    "en": "3D preview is unavailable on this client.",
+    "pt-br": "Prévia 3D indisponível neste cliente."
+  },
+  "simple.delivery.editor.routes": {
+    "en": "Depot routes",
+    "pt-br": "Rotas do depósito"
+  },
+  "simple.delivery.editor.reward-placeholder": {
+    "en": "Route reward. Leave blank to use the default.",
+    "pt-br": "Valor da rota. Vazio usa o padrão."
+  },
+  "simple.delivery.editor.reward-label": {
+    "en": "Reward ($)",
+    "pt-br": "Recompensa ($)"
+  },
+  "simple.delivery.editor.saving": {
+    "en": "Saving changes…",
+    "pt-br": "Salvando alterações…"
+  },
+  "simple.delivery.editor.save-unconfirmed": {
+    "en": "Save not confirmed. Check the chat for a message.",
+    "pt-br": "Salvamento não confirmado. Confira o aviso no chat."
+  },
+  "simple.delivery.editor.cancel": {
+    "en": "Cancel",
+    "pt-br": "Cancelar"
+  },
+  "simple.delivery.editor.save-point": {
+    "en": "Save changes",
+    "pt-br": "Salvar alterações"
+  },
+  "simple.delivery.editor.depot": {
+    "en": "Manage depot",
+    "pt-br": "Configurar depósito"
+  },
+  "simple.delivery.editor.manage-recipient": {
+    "en": "Manage recipient",
+    "pt-br": "Configurar recebedor"
+  },
+  "simple.delivery.editor.active": {
+    "en": "Active",
+    "pt-br": "Ativo"
+  },
+  "simple.delivery.editor.inactive": {
+    "en": "Inactive",
+    "pt-br": "Inativo"
+  },
+  "simple.delivery.editor.outfit": {
+    "en": "Outfit: ",
+    "pt-br": "Roupa: "
+  },
+  "simple.delivery.editor.face": {
+    "en": "Face: ",
+    "pt-br": "Rosto: "
+  },
+  "simple.delivery.editor.no-routes": {
+    "en": "No routes at this point",
+    "pt-br": "Nenhuma rota neste ponto"
+  },
+  "simple.delivery.editor.npc-inactive": {
+    "en": "NPC inactive",
+    "pt-br": "NPC inativo"
+  },
+  "simple.delivery.editor.too-close": {
+    "en": "Too close to the depot",
+    "pt-br": "Muito perto do depósito"
+  },
+  "simple.delivery.editor.name-required": {
+    "en": "Enter a name.",
+    "pt-br": "Informe o nome."
+  },
+  "simple.delivery.editor.reward-range": {
+    "en": "Enter a value from 1 to 100000 or leave it blank to use the default.",
+    "pt-br": "Informe um valor de 1 a 100000 ou deixe vazio para usar o padrão."
+  },
+  "simple.delivery.editor.chat-unavailable": {
+    "en": "DXRP chat is unavailable.",
+    "pt-br": "Chat do DXRP indisponível."
+  },
+  "simple.delivery.outfit.casual": {
+    "en": "Casual",
+    "pt-br": "Casual"
+  },
+  "simple.delivery.outfit.sports": {
+    "en": "Sportswear",
+    "pt-br": "Esportivo"
+  },
+  "simple.delivery.outfit.urban": {
+    "en": "Streetwear",
+    "pt-br": "Urbano"
+  },
+  "simple.delivery.face.neutral": {
+    "en": "Neutral",
+    "pt-br": "Neutro"
+  },
+  "simple.delivery.face.smile": {
+    "en": "Smile",
+    "pt-br": "Sorriso"
+  },
+  "simple.delivery.face.serious": {
+    "en": "Serious",
+    "pt-br": "Sério"
+  },
+  "simple.delivery.delivery.collected": {
+    "en": "Cargo picked up. Deliver to {0} for ${1}.",
+    "pt-br": "Carga coletada. Entregue em {0} por ${1}."
+  },
+  "simple.delivery.delivery.paid": {
+    "en": "Delivery completed. You received ${0}.",
+    "pt-br": "Entrega concluída. Você recebeu ${0}."
+  },
+  "simple.delivery.admin.point-too-close": {
+    "en": "The point is too close to {0}.",
+    "pt-br": "O ponto está muito perto de {0}."
+  },
+  "simple.delivery.admin.page-usage": {
+    "en": "Use /deliverypoint list [page]. Available pages: 1 to {0}.",
+    "pt-br": "Use /deliverypoint list [página]. Páginas disponíveis: 1 a {0}."
+  },
+  "simple.delivery.admin.page-summary": {
+    "en": "Depot: {0} | Destinations: {1} | Page {2}/{3}",
+    "pt-br": "Depósito: {0} | Destinos: {1} | Página {2}/{3}"
+  },
+  "simple.delivery.admin.reward-range": {
+    "en": "Enter a whole number from 1 to {0} or use default.",
+    "pt-br": "Use um valor inteiro de 1 a {0} ou default."
+  },
+  "simple.delivery.admin.reward-saved": {
+    "en": "{0} pays {1}.",
+    "pt-br": "{0} paga {1}."
+  },
+  "simple.delivery.hud.depot": {
+    "en": "Depot",
+    "pt-br": "Depósito"
+  },
+  "simple.delivery.market.tier": {
+    "en": "Backpack {0}",
+    "pt-br": "Backpack {0}"
+  },
+  "simple.delivery.market.upgraded": {
+    "en": "Backpack {0} purchased. Capacity: {1} slots.",
+    "pt-br": "Backpack {0} adquirida. Capacidade: {1} espaços."
+  },
+  "simple.delivery.picker.in-progress": {
+    "en": "In progress",
+    "pt-br": "Em andamento"
+  },
+  "simple.delivery.delivery.already-active": {
+    "en": "This route is already in progress.",
+    "pt-br": "Esta rota já está em andamento."
+  },
+  "simple.delivery.cargo.drop": {
+    "en": "Drop cargo",
+    "pt-br": "Dropar mercadorias"
+  },
+  "simple.delivery.cargo.interact-hint": {
+    "en": "Hold to interact",
+    "pt-br": "Segure para interagir"
+  },
+  "simple.delivery.cargo.confirm-drop": {
+    "en": "Confirm and cancel routes",
+    "pt-br": "Confirmar e cancelar as rotas"
+  },
+  "simple.delivery.cargo.drop-unavailable": {
+    "en": "Equip the Backpack and carry active cargo to drop crates.",
+    "pt-br": "Equipe a Backpack e tenha carga ativa para largar as caixas."
+  },
+  "simple.delivery.cargo.dropped-crate": {
+    "en": "Delivery crate — {0}",
+    "pt-br": "Caixa de entrega — {0}"
+  },
+  "simple.delivery.cargo.drop-failed": {
+    "en": "The crates could not be dropped. Your cargo is still in your Backpack.",
+    "pt-br": "As caixas não puderam ser largadas. A carga continua na sua Backpack."
+  },
+  "simple.delivery.cargo.dropped": {
+    "en": "You dropped {0} crate(s). The routes were canceled.",
+    "pt-br": "Você largou {0} caixa(s). As rotas foram canceladas."
+  },
+  "simple.delivery.buyer.editor": {
+    "en": "Configure black market buyer",
+    "pt-br": "Configurar comprador clandestino"
+  },
+  "simple.delivery.buyer.list": {
+    "en": "Black market buyers",
+    "pt-br": "Compradores clandestinos"
+  },
+  "simple.delivery.buyer.interact": {
+    "en": "Trade cargo",
+    "pt-br": "Negociar mercadorias"
+  },
+  "simple.delivery.buyer.inactive": {
+    "en": "The buyer is unavailable.",
+    "pt-br": "O comprador está indisponível."
+  },
+  "simple.delivery.buyer.prices": {
+    "en": "Price per unit",
+    "pt-br": "Recompensa por unidade"
+  },
+  "simple.delivery.buyer.prices-placeholder": {
+    "en": "Example: Supplies: 40; Briefcase: 120; @box: 20",
+    "pt-br": "Ex.: Suprimentos: 40; Maleta: 120; @box: 20"
+  },
+  "simple.delivery.buyer.default-box": {
+    "en": "Use @box to price the default route crate.",
+    "pt-br": "Use @box para precificar a caixa de rota padrão."
+  },
+  "simple.delivery.buyer.invalid-prices": {
+    "en": "Use Item: price; Other item: price. Up to 24 items at $1 to $100,000 per unit.",
+    "pt-br": "Use Item: preço; Outro item: preço. Até 24 itens, de $1 a $100.000 por unidade."
+  },
+  "simple.delivery.buyer.bring-crate": {
+    "en": "Take a crate discarded by another courier out of your Pocket near the buyer.",
+    "pt-br": "Tire do Pocket uma caixa descartada por outro entregador e coloque-a perto do comprador."
+  },
+  "simple.delivery.buyer.unpriced": {
+    "en": "The buyer needs a price for every item in this crate.",
+    "pt-br": "O comprador não tem preço para todos os itens desta caixa."
+  },
+  "simple.delivery.buyer.quote": {
+    "en": "{0} · ${1}. Press [E] again to sell.",
+    "pt-br": "{0} · ${1}. Pressione [E] novamente para vender."
+  },
+  "simple.delivery.buyer.failed": {
+    "en": "The purchase could not be confirmed.",
+    "pt-br": "Não foi possível confirmar a compra."
+  },
+  "simple.delivery.buyer.paid": {
+    "en": "Crate sold for ${0}.",
+    "pt-br": "Caixa vendida por ${0}."
+  },
+  "simple.delivery.cargo.drop-all": {
+    "en": "Drop all crates",
+    "pt-br": "Largar todas as caixas"
+  },
+  "simple.delivery.cargo.drop-one": {
+    "en": "Drop crate",
+    "pt-br": "Largar caixa"
+  },
+  "simple.delivery.cargo.confirm-one": {
+    "en": "Confirm drop",
+    "pt-br": "Confirmar descarte"
+  },
+  "simple.delivery.cargo.recover": {
+    "en": "Recover crate",
+    "pt-br": "Recuperar caixa"
+  },
+  "simple.delivery.cargo.recovery-equip": {
+    "en": "Equip the Backpack to recover the crate.",
+    "pt-br": "Equipe a Backpack para recuperar a caixa."
+  },
+  "simple.delivery.cargo.recovery-unavailable": {
+    "en": "This crate's route is unavailable.",
+    "pt-br": "A rota desta caixa está indisponível."
+  },
+  "simple.delivery.cargo.recovery-failed": {
+    "en": "The crate could not be recovered. Try again.",
+    "pt-br": "A caixa não pôde ser recuperada. Tente novamente."
+  },
+  "simple.delivery.cargo.recovered": {
+    "en": "Crate recovered. Resume the delivery to {0}.",
+    "pt-br": "Caixa recuperada. Retome a entrega para {0}."
+  },
+  "simple.delivery.progress.required": {
+    "en": "Requires level {0}",
+    "pt-br": "Requer nível {0}"
+  },
+  "simple.delivery.progress.level-field": {
+    "en": "Minimum level",
+    "pt-br": "Nível mínimo"
+  },
+  "simple.delivery.progress.xp-field": {
+    "en": "Delivery XP",
+    "pt-br": "XP da entrega"
+  },
+  "simple.delivery.progress.invalid-fields": {
+    "en": "Enter a level from 1 to {0} and XP from 0 to {1}.",
+    "pt-br": "Informe um nível de 1 a {0} e XP de 0 a {1}."
+  },
+  "simple.delivery.progress.current": {
+    "en": "Level {0} · {1}/{2} XP",
+    "pt-br": "Nível {0} · {1}/{2} XP"
+  },
+  "simple.delivery.progress.at-max": {
+    "en": "Level {0} · {1} XP · Max level",
+    "pt-br": "Nível {0} · {1} XP · Nível máximo"
+  },
+  "simple.delivery.progress.level-up": {
+    "en": "You reached courier level {0}!",
+    "pt-br": "Você chegou ao nível {0} de entregador!"
+  },
+  "simple.delivery.progress.gained": {
+    "en": "+{0} XP · {1}",
+    "pt-br": "+{0} XP · {1}"
+  }
+}

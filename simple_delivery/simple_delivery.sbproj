@@ -1,0 +1,24 @@
+{
+  "Title": "[DXRP] Simple Delivery",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "simple_delivery",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "GameNetworkType": "Multiplayer",
+    "ParentPackage": "dxura.rp",
+    "WorkshopTags": [],
+    "WorkshopId": 3865582942
+  }
+}

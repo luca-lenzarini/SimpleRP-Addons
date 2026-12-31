@@ -11,7 +11,7 @@
       "Type": 2,
       "Description": "Look at a door and press R to manage job and group access, purchase availability and persistent door settings.",
       "PrimaryReference": "SimpleDoorSystem",
-      "BaseConfig": "{\"MapKey\":\"\"}"
+      "BaseConfig": "{}"
     }
   ],
   "Permissions": [

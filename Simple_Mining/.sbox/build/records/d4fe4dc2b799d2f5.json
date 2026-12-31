@@ -1,20 +1,20 @@
 {
   "Source": "addons/simple_mining/simple_mining.dxaddon",
-  "Job": "970f84c447fe4364a20097b4d986b07f",
+  "Job": "6ca2bbdc587f4487aefde18515bc0d6b",
   "Outputs": {
     "addons/simple_mining/simple_mining.dxaddon_c": {
-      "Size": 2207,
-      "Time": 639340280010036999,
-      "Hash": "3e3e3d90fd20bdf0"
+      "Size": 2415,
+      "Time": 639340936883021119,
+      "Hash": "3ba843e7956cf691"
     }
   },
   "Inputs": [
     {
       "Path": "e:/s\u0026box addons/simple_mining/assets/addons/simple_mining/simple_mining.dxaddon",
       "Exists": true,
-      "Checksum": 1201837347,
-      "Size": 2038,
-      "Time": 639340280006523990
+      "Checksum": 3101549015,
+      "Size": 2220,
+      "Time": 639340915560000000
     },
     {
       "Path": "e:/s\u0026box addons/simple_mining/assets/addons/simple_mining/simple_mining.dxaddon_d",
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.03
 }

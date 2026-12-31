@@ -1,20 +1,20 @@
 {
   "Source": "addons/simple_doors/simple_doors.dxaddon",
-  "Job": "41371e6f12ae485d9947ad8a2a4523d0",
+  "Job": "d1c6765bcd28480b94825fca5321f6c8",
   "Outputs": {
     "addons/simple_doors/simple_doors.dxaddon_c": {
-      "Size": 1303,
-      "Time": 639340086697072023,
-      "Hash": "f0aec2c267f1dfc8"
+      "Size": 1272,
+      "Time": 639340985100536760,
+      "Hash": "f15d0b2d9c677b30"
     }
   },
   "Inputs": [
     {
       "Path": "e:/s\u0026box addons/simple_doors/assets/addons/simple_doors/simple_doors.dxaddon",
       "Exists": true,
-      "Checksum": 1684398497,
-      "Size": 1021,
-      "Time": 639340073480000000
+      "Checksum": 77739448,
+      "Size": 1008,
+      "Time": 639340985071370139
     },
     {
       "Path": "e:/s\u0026box addons/simple_doors/assets/addons/simple_doors/simple_doors.dxaddon_d",
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.01
+  "Seconds": 0.08
 }

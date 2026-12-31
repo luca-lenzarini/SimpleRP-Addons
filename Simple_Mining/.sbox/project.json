@@ -1,27 +1,27 @@
 {
   "LocalAssetBrowser.History": {
     "Value": "[\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\equipment\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\entities\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\models\\\\pickaxe\u0022,\u0022E:\\\\S\\u0026box Addons\\\\Simple_Mining\\\\Assets\\\\simple_mining\\\\entities\u0022]",
-    "Timeout": 1801022902,
+    "Timeout": 1801087928,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.HistoryIdx": {
     "Value": "20",
-    "Timeout": 1801022902,
+    "Timeout": 1801087928,
     "DeleteAt": 0
   },
   "scenes/main_menu.scene.Viewport0": {
     "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1801023451,
+    "Timeout": 1801104677,
     "DeleteAt": 0
   },
   "SceneView.Viewport0.Settings": {
     "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
-    "Timeout": 1801023688,
+    "Timeout": 1801104677,
     "DeleteAt": 0
   },
   "simple_mining/equipment/w_pickaxe.prefab.Viewport0": {
     "Value": "{\u0022CameraPosition\u0022:\u0022-77.5993729,-14.6449404,27.5324059\u0022,\u0022CameraRotation\u0022:\u0022-0.000622733613,0.101922616,0.00607793452,0.994773626\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1801023688,
+    "Timeout": 1801104677,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Model.History": {
@@ -35,23 +35,23 @@
     "DeleteAt": 0
   },
   "editor.openscenes": {
-    "Value": "[\u0022scenes/main_menu.scene\u0022,\u0022simple_mining/equipment/w_pickaxe.prefab\u0022]",
-    "Timeout": 1801021787,
+    "Value": "[\u0022scenes/main_menu.scene\u0022,\u0022simple_mining/equipment/w_pickaxe.prefab\u0022,\u0022simple_mining/entities/silver_ore.prefab\u0022]",
+    "Timeout": 1801104675,
     "DeleteAt": 0
   },
   "editor.activescene": {
-    "Value": "\u0022scenes/game.scene\u0022",
-    "Timeout": 1801021787,
+    "Value": "\u0022scenes/main_menu.scene\u0022",
+    "Timeout": 1801104675,
     "DeleteAt": 0
   },
   "scenes/game.scene.Viewport0": {
     "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1801023688,
+    "Timeout": 1801099042,
     "DeleteAt": 0
   },
   "simple_mining/entities/silver_ore.prefab.Viewport0": {
     "Value": "{\u0022CameraPosition\u0022:\u0022-83.3845825,-82.9096146,116.524864\u0022,\u0022CameraRotation\u0022:\u0022-0.137604013,0.341439128,0.347548276,0.862377286\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1801023688,
+    "Timeout": 1801104677,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Model.ViewMode": {
@@ -72,6 +72,21 @@
   "LocalAssetBrowser.Model.ShowRecursiveFiles": {
     "Value": "false",
     "Timeout": 1801022930,
+    "DeleteAt": 0
+  },
+  "Window.SboxSceneEditor.Dock": {
+    "Value": "AAAEZXjajZRvT8IwEMbf\u002Bykue4/8C4YlYwQhKIkoCtPXdTuhofRIWxCMH94WEMaA6au1d0\u002Bf37W9LmiuZgKWqDQn2fDK1yUPUMaUcDlueNGoW6h7zTB4Nq1kyWSMSYfiqc0N19rgDF73Cz2INKr0vE3SMC5tZDtFaRQTbzwZo2l4R1MvDPZq6ApiZoMv2fhwLrgxNvykuF1iM87\u002B29kvpPWpWk1LIYMRe9\u002BBFkqhS91zVEzFk7WVbDnwyGaYTkBbkMbEoYphUHRGl5CF/yCPd2W3wsYbRaaAjOxcESlAJQ0gqUlg1rCltR3fKvq0l5AxPCbv1v/F9FPMLKyDSxgRCX1wKZ\u002BAWkJQvDm6XNndIIIX1LRQMeYKB6g\u002BSM1cD\u002BbJhigwdlQYosk17PNV\u002BqhOBZFMKDffgwGTmH8MfVpyhD6bnrB\u002Bm41/oQ79ug/Vig8lCIrbiP3u2vBiL/SkntvNkspe0CGR0wkPfDxxz\u002BzCG9gUUSv5UK5VbsANzlVW3D9bO77wkwivfgDvZG2v",
+    "Timeout": 1801024117,
+    "DeleteAt": 0
+  },
+  "SceneView.Layout": {
+    "Value": "{\u0022Layout\u0022:0,\u0022SplitterState\u0022:[]}",
+    "Timeout": 1801104677,
+    "DeleteAt": 0
+  },
+  "gizmo.settings": {
+    "Value": "{\u0022EditMode\u0022:\u0022position\u0022,\u0022Selection\u0022:true,\u0022ViewMode\u0022:\u00223d\u0022,\u0022GizmosEnabled\u0022:true,\u0022GizmoScale\u0022:1,\u0022WorldSpaceGizmos\u0022:false,\u0022GizmoDepthTest\u0022:false,\u0022GizmoRenderDistance\u0022:0,\u0022GridSpacing\u0022:32,\u0022SnapToGrid\u0022:false,\u0022SnapToAngles\u0022:true,\u0022AngleSpacing\u0022:15,\u0022GlobalSpace\u0022:false,\u0022DebugActionGraphs\u0022:false,\u0022DisabledGizmos\u0022:{}}",
+    "Timeout": 1801104677,
     "DeleteAt": 0
   }
 }

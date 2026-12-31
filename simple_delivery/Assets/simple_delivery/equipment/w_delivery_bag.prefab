@@ -1,0 +1,47 @@
+{
+  "RootObject": {
+    "__guid": "07a2a895-b1e9-43d8-a6d1-7a0d9df5a7fe",
+    "__version": 2,
+    "Name": "w_delivery_bag",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Sandbox.SkinnedModelRenderer",
+        "__guid": "28cb9142-8c22-4897-a958-fadb011da92e",
+        "__enabled": false,
+        "Model": null,
+        "UseAnimGraph": false
+      },
+      {
+        "__type": "Dxura.RP.Game.Equipment",
+        "__guid": "0572c272-99fd-4219-b02e-038b3030addf",
+        "__enabled": true,
+        "HoldType": "None",
+        "Handedness": "Right",
+        "CanDrop": false,
+        "IsPurchasable": false,
+        "UseCrosshair": false,
+        "ViewModelPrefab": null,
+        "ModelRenderer": {
+          "_type": "component",
+          "component_id": "28cb9142-8c22-4897-a958-fadb011da92e",
+          "go": "07a2a895-b1e9-43d8-a6d1-7a0d9df5a7fe",
+          "component_type": "SkinnedModelRenderer"
+        }
+      }
+    ],
+    "Children": [],
+    "__variables": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

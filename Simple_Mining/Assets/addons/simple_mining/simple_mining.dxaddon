@@ -1,7 +1,7 @@
 {
   "AddonId": "ce296266-a374-44a5-a8a3-4da33f77bdcd",
   "Name": "[DXRP] Simple Mining",
-  "Description": "Prototype: equip a pickaxe, break a test rock, receive cash and wait for respawn.",
+  "Description": "Mine silver ore, collect it in a session bag and sell it to an ore buyer.",
   "InjectInEditor": true,
   "GlobalBaseConfig": "{}",
   "Contents": [
@@ -9,9 +9,9 @@
       "Id": "abb66185-7d91-4220-b7fb-1aab435b371c",
       "Name": "Mining System",
       "Type": 2,
-      "Description": "Host-authoritative test mining loop.",
+      "Description": "Host-authoritative mining, session ore bag and ore buyer.",
       "PrimaryReference": "SimpleMiningSystem",
-      "BaseConfig": "{\"AllowNativePryBar\":false,\"JobTag\":\"Mining\"}"
+      "BaseConfig": "{\"AllowNativePryBar\":false,\"JobTag\":\"Mining\",\"OrePerRockMin\":1,\"OrePerRockMax\":3,\"BagCapacity\":30,\"UnitPrice\":50,\"BuyerModel\":\"models/citizen/citizen.vmdl\"}"
     },
     {
       "Id": "54c829a8-1d55-4779-b8b5-da589c3d81df",
@@ -31,8 +31,8 @@
     {
       "Id": "f561a6a6-3ead-4f0d-9d71-f56169c76447",
       "Identifier": "manage",
-      "Name": "Place test rock",
-      "Description": "Place or move the temporary mining rock.",
+      "Name": "Place test mining objects",
+      "Description": "Place or move the temporary mining rock and ore buyer.",
       "Category": "Simple Mining"
     }
   ],
@@ -46,7 +46,9 @@
         "Color": 16753920,
         "Model": "",
         "Clothes": [],
-        "JobTags": ["Mining"],
+        "JobTags": [
+          "Mining"
+        ],
         "Salary": 25,
         "Health": 100,
         "MaxCount": 4,

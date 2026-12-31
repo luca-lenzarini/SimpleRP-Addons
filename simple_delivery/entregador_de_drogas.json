@@ -1,0 +1,18 @@
+{
+  "Key": "clandestine_courier",
+  "Name": "Entregador de Drogas",
+  "JobGroup": "Criminosos",
+  "Description": "Retire a carga no depósito clandestino e entregue ao recebedor indicado. O pagamento é feito ao concluir a entrega.",
+  "Color": 8078254,
+  "Model": "",
+  "Clothes": [],
+  "JobTags": ["DrugDelivery"],
+  "Salary": 0,
+  "Health": 100,
+  "MaxCount": 4,
+  "Selectable": true,
+  "Demotable": true,
+  "VoteRequired": false,
+  "IncludeDefaultEquipment": true,
+  "Equipment": ["aa26d6b8-aa67-4190-b63b-321641191932"]
+}

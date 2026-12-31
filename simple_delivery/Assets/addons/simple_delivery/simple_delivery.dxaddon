@@ -1,0 +1,161 @@
+{
+  "AddonId": "711c8922-c279-4437-950b-9deef2af0e35",
+  "Name": "[DXRP] Simple Delivery",
+  "Description": "Emprego de entregador com caixas, NPCs por mapa e pagamento por entrega. / Courier job with packages, NPC recipients per map and payment per delivery.",
+  "InjectInEditor": true,
+  "GlobalBaseConfig": "{}",
+  "Contents": [
+    {
+      "Id": "38c64a5a-6e5c-4d00-8673-3e493d00754f",
+      "Name": "Simple Delivery System",
+      "Type": 2,
+      "Description": "Coleta no depósito, entrega a NPCs e pagamento na carteira. / Depot pickup, NPC delivery and wallet payment.",
+      "PrimaryReference": "SimpleDeliverySystem",
+      "BaseConfig": "{\"MinimumRouteDistance\":256,\"BagCapacity\":5,\"Bag1Capacity\":10,\"Bag2Capacity\":20,\"Bag3Capacity\":30,\"ProgressionLevels\":[{\"Experience\":0,\"RewardBonusPercent\":0},{\"Experience\":100,\"RewardBonusPercent\":5},{\"Experience\":250,\"RewardBonusPercent\":10},{\"Experience\":500,\"RewardBonusPercent\":15},{\"Experience\":900,\"RewardBonusPercent\":20}]}"
+    },
+    {
+      "Id": "aa26d6b8-aa67-4190-b63b-321641191932",
+      "Name": "#simple.delivery.bag.name",
+      "Type": 1,
+      "Description": "Clique para consultar a carga de entrega. / Click to view delivery cargo.",
+      "PrimaryReference": "simple_delivery/equipment/w_delivery_bag.prefab",
+      "Grouping": "Utility",
+      "IconPath": null,
+      "BaseConfig": "{}"
+    },
+    {
+      "Id": "7a633fe6-5390-4763-b138-af39c57f3f0d",
+      "Name": "Backpack 1",
+      "Type": 0,
+      "Description": "First capacity upgrade for the standard courier backpack.",
+      "PrimaryReference": "simple_delivery/market/backpack_1.prefab",
+      "Grouping": "Courier",
+      "BaseConfig": "{}"
+    },
+    {
+      "Id": "38503610-d641-4341-9f61-97ca86af28c9",
+      "Name": "Backpack 2",
+      "Type": 0,
+      "Description": "Increases the capacity of your courier backpack.",
+      "PrimaryReference": "simple_delivery/market/backpack_2.prefab",
+      "Grouping": "Courier",
+      "BaseConfig": "{}"
+    },
+    {
+      "Id": "a5232922-8e45-4166-ad7e-38e73d8b94c0",
+      "Name": "Backpack 3",
+      "Type": 0,
+      "Description": "Unlocks the highest courier backpack capacity.",
+      "PrimaryReference": "simple_delivery/market/backpack_3.prefab",
+      "Grouping": "Courier",
+      "BaseConfig": "{}"
+    }
+  ],
+  "Permissions": [
+    {
+      "Id": "54182b4a-e882-462a-8a94-a83802fbeb79",
+      "Identifier": "manage",
+      "Name": "Configurar pontos de entrega",
+      "Description": "Allows players to configure delivery depots, NPC recipients, route assignments, and rewards.",
+      "Category": "Simple Delivery"
+    }
+  ],
+  "Suggestions": {
+    "Jobs": [
+      {
+        "Key": "delivery",
+        "Name": "Entregador",
+        "JobGroup": "Civis",
+        "Description": "Retire caixas no depósito e entregue nos endereços indicados. / Pick up packages at the depot and deliver them to the marked destinations.",
+        "Color": 3267751,
+        "Model": "",
+        "Clothes": [],
+        "JobTags": ["Delivery"],
+        "Salary": 0,
+        "Health": 100,
+        "MaxCount": 4,
+        "Selectable": true,
+        "Demotable": true,
+        "VoteRequired": false,
+        "IncludeDefaultEquipment": true,
+        "Equipment": ["aa26d6b8-aa67-4190-b63b-321641191932"]
+      },
+      {
+        "Key": "clandestine_courier",
+        "Name": "#simple.delivery.job.drug-courier.name",
+        "JobGroup": "Criminosos",
+        "Description": "Retire a carga no depósito clandestino e entregue ao recebedor indicado. O pagamento é feito ao concluir a entrega.",
+        "Color": 8078254,
+        "Model": "",
+        "Clothes": [],
+        "JobTags": ["DrugDelivery"],
+        "Salary": 0,
+        "Health": 100,
+        "MaxCount": 4,
+        "Selectable": true,
+        "Demotable": true,
+        "VoteRequired": false,
+        "IncludeDefaultEquipment": true,
+        "Equipment": ["aa26d6b8-aa67-4190-b63b-321641191932"]
+      }
+    ],
+    "Content": [
+      {
+        "Content": "7a633fe6-5390-4763-b138-af39c57f3f0d",
+        "InstalledByDefault": true,
+        "Limit": 1,
+        "HealthEnabled": false,
+        "DestroyOnDisconnect": true,
+        "DestroyOnJobChange": true,
+        "AllowOwnershipTransfer": false
+      },
+      {
+        "Content": "38503610-d641-4341-9f61-97ca86af28c9",
+        "InstalledByDefault": true,
+        "Limit": 1,
+        "HealthEnabled": false,
+        "DestroyOnDisconnect": true,
+        "DestroyOnJobChange": true,
+        "AllowOwnershipTransfer": false
+      },
+      {
+        "Content": "a5232922-8e45-4166-ad7e-38e73d8b94c0",
+        "InstalledByDefault": true,
+        "Limit": 1,
+        "HealthEnabled": false,
+        "DestroyOnDisconnect": true,
+        "DestroyOnJobChange": true,
+        "AllowOwnershipTransfer": false
+      }
+    ],
+    "MarketItems": [
+      {
+        "Key": "courier_backpack_1",
+        "Content": "7a633fe6-5390-4763-b138-af39c57f3f0d",
+        "Grouping": "Courier",
+        "SortOrder": 1,
+        "Cost": 250,
+        "Quantity": 1,
+        "WhitelistJobTags": ["Delivery", "DrugDelivery"]
+      },
+      {
+        "Key": "courier_backpack_2",
+        "Content": "38503610-d641-4341-9f61-97ca86af28c9",
+        "Grouping": "Courier",
+        "SortOrder": 2,
+        "Cost": 750,
+        "Quantity": 1,
+        "WhitelistJobTags": ["Delivery", "DrugDelivery"]
+      },
+      {
+        "Key": "courier_backpack_3",
+        "Content": "a5232922-8e45-4166-ad7e-38e73d8b94c0",
+        "Grouping": "Courier",
+        "SortOrder": 3,
+        "Cost": 1500,
+        "Quantity": 1,
+        "WhitelistJobTags": ["Delivery", "DrugDelivery"]
+      }
+    ]
+  }
+}

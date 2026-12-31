@@ -43,9 +43,13 @@
     "en": "Owner",
     "pt-br": "Proprietário"
   },
+  "simple.doors.owner-unavailable": {
+    "en": "To assign an owner, make the door available for purchase and clear its job or group restriction.",
+    "pt-br": "Para escolher um proprietário, habilite a compra da porta e remova o vínculo com profissão ou grupo."
+  },
   "simple.doors.price": {
-    "en": "Price",
-    "pt-br": "Preço"
+    "en": "Purchase price",
+    "pt-br": "Preço de compra"
   },
   "simple.doors.reference-unavailable": {
     "en": "Current reference unavailable",
@@ -57,7 +61,7 @@
   },
   "simple.doors.status-chat-unavailable": {
     "en": "DXRP chat unavailable. Changes were not sent.",
-    "pt-br": "Chat do DXRP indisponível. Não foi enviado."
+    "pt-br": "O chat do DXRP está indisponível. As alterações não foram enviadas."
   },
   "simple.doors.status-exclusive": {
     "en": "Choose either a group or a job before saving.",
@@ -67,13 +71,165 @@
     "en": "Choose a valid reference before saving.",
     "pt-br": "Escolha uma referência válida antes de salvar."
   },
-  "simple.doors.status-occupied": {
-    "en": "Occupied door: owner and price are preserved.",
-    "pt-br": "Porta ocupada: proprietário e preço são preservados."
+  "simple.doors.status-invalid-price": {
+    "en": "Enter a whole price from 0 to 4,294,967,295.",
+    "pt-br": "Informe um preço inteiro de 0 a 4.294.967.295."
   },
   "simple.doors.status-restricted": {
-    "en": "Job/group doors cannot be purchased.",
-    "pt-br": "Portas de cargo/grupo não podem ser compradas."
+    "en": "Doors assigned to a job or group cannot be purchased.",
+    "pt-br": "Portas vinculadas a uma profissão ou grupo não podem ser compradas."
+  },
+  "simple.doors.command-help": {
+    "en": "Internal Simple Doors management command (R).",
+    "pt-br": "Comando interno de gerenciamento do Simple Doors (R)."
+  },
+  "simple.doors.chat.editor-unavailable": {
+    "en": "The door editor is unavailable.",
+    "pt-br": "O editor de portas está indisponível."
+  },
+  "simple.doors.chat.save-failed": {
+    "en": "Could not save the door settings. Check the server console.",
+    "pt-br": "Não foi possível salvar a configuração da porta. Confira o console do servidor."
+  },
+  "simple.doors.chat.permission-denied": {
+    "en": "You do not have permission to manage doors.",
+    "pt-br": "Você não tem permissão para gerenciar portas."
+  },
+  "simple.doors.chat.invalid-request": {
+    "en": "Invalid request.",
+    "pt-br": "Solicitação inválida."
+  },
+  "simple.doors.chat.wait-for-map": {
+    "en": "Wait for the map to finish loading.",
+    "pt-br": "Aguarde o carregamento do mapa."
+  },
+  "simple.doors.chat.storage-unavailable": {
+    "en": "Could not load the door settings. Check the server console.",
+    "pt-br": "Não foi possível carregar a configuração das portas. Confira o console do servidor."
+  },
+  "simple.doors.chat.aim-at-door": {
+    "en": "Aim at the same door again and move closer.",
+    "pt-br": "Mire novamente na mesma porta e aproxime-se."
+  },
+  "simple.doors.chat.invalid-owner": {
+    "en": "Invalid owner.",
+    "pt-br": "Proprietário inválido."
+  },
+  "simple.doors.chat.owner-updated": {
+    "en": "Door owner updated.",
+    "pt-br": "Proprietário da porta atualizado."
+  },
+  "simple.doors.chat.invalid-access": {
+    "en": "Invalid configuration. Doors restricted to a job or group cannot be purchased.",
+    "pt-br": "Configuração inválida. Portas vinculadas a uma profissão ou grupo não podem ser compradas."
+  },
+  "simple.doors.chat.invalid-door-or-access": {
+    "en": "The door could not be uniquely identified, or the selected job or group is invalid.",
+    "pt-br": "Não foi possível identificar a porta com segurança, ou a profissão ou o grupo selecionado é inválido."
+  },
+  "simple.doors.chat.settings-and-owner-saved": {
+    "en": "Door settings and owner saved.",
+    "pt-br": "Configuração e proprietário da porta salvos."
+  },
+  "simple.doors.chat.settings-saved": {
+    "en": "Door settings saved.",
+    "pt-br": "Configuração da porta salva."
+  },
+  "simple.doors.chat.owner-changed": {
+    "en": "The owner changed. Select an owner again.",
+    "pt-br": "O proprietário mudou. Selecione novamente."
+  },
+  "simple.doors.chat.owner-offline": {
+    "en": "The selected player is no longer connected.",
+    "pt-br": "O jogador selecionado não está mais conectado."
+  },
+  "simple.doors.chat.door-limit": {
+    "en": "The selected player has reached the door limit.",
+    "pt-br": "O jogador selecionado atingiu o limite de portas."
+  },
+  "simple.doors.error.map-id-too-long": {
+    "en": "The map ID is too long for the door settings filename.",
+    "pt-br": "A identificação do mapa é longa demais para o nome do arquivo de configuração das portas."
+  },
+  "simple.doors.error.storage-map-or-version": {
+    "en": "The file belongs to another map or uses an unsupported version.",
+    "pt-br": "O arquivo é de outro mapa ou usa uma versão incompatível."
+  },
+  "simple.doors.error.storage-invalid-line": {
+    "en": "Invalid door record on line",
+    "pt-br": "Registro de porta inválido na linha"
+  },
+  "simple.doors.error.storage-incomplete": {
+    "en": "The door settings file is incomplete.",
+    "pt-br": "O arquivo de configuração das portas está incompleto."
+  },
+  "simple.doors.error.storage-not-ready": {
+    "en": "Door storage is not initialized.",
+    "pt-br": "O armazenamento das configurações das portas não foi inicializado."
+  },
+  "simple.doors.error.storage-changed": {
+    "en": "The door settings file changed on disk. Reload the map.",
+    "pt-br": "O arquivo de configuração das portas foi alterado no disco. Recarregue o mapa."
+  },
+  "simple.doors.error.backup-verification": {
+    "en": "Could not verify the backup.",
+    "pt-br": "Não foi possível verificar o backup."
+  },
+  "simple.doors.error.write-verification": {
+    "en": "Could not verify the saved file.",
+    "pt-br": "Não foi possível verificar a gravação do arquivo."
+  },
+  "simple.doors.log.script-loaded": {
+    "en": "CSX loaded",
+    "pt-br": "CSX carregado"
+  },
+  "simple.doors.log.system-ready": {
+    "en": "Individual door editor",
+    "pt-br": "Editor de portas individuais"
+  },
+  "simple.doors.log.legacy-storage": {
+    "en": "Using an existing legacy door settings file",
+    "pt-br": "Usando um arquivo de configuração de portas da versão anterior"
+  },
+  "simple.doors.log.doors-configured": {
+    "en": "doors configured",
+    "pt-br": "portas configuradas"
+  },
+  "simple.doors.log.storage-blocked": {
+    "en": "Could not load door settings from",
+    "pt-br": "Não foi possível carregar a configuração das portas de"
+  },
+  "simple.doors.log.waiting-for-map": {
+    "en": "Waiting for DXRP to load a map.",
+    "pt-br": "Aguardando o DXRP carregar um mapa."
+  },
+  "simple.doors.log.hud-created": {
+    "en": "HUD created for the local player.",
+    "pt-br": "HUD criado para o jogador local."
+  },
+  "simple.doors.log.hud-initialized": {
+    "en": "HUD initialized.",
+    "pt-br": "HUD inicializado."
+  },
+  "simple.doors.log.editor-opened": {
+    "en": "Door editor opened",
+    "pt-br": "Editor da porta aberto"
+  },
+  "simple.doors.log.owner-picker-opened": {
+    "en": "Owner picker opened",
+    "pt-br": "Seletor de proprietário aberto"
+  },
+  "simple.doors.log.online-players": {
+    "en": "players online",
+    "pt-br": "jogadores online"
+  },
+  "simple.doors.log.permission": {
+    "en": "Permission",
+    "pt-br": "Permissão"
+  },
+  "simple.doors.log.permission-granted": {
+    "en": "authorized",
+    "pt-br": "autorizado"
   },
   "simple.doors.tradeable": {
     "en": "Available for purchase",

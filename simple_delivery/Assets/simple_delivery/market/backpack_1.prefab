@@ -1,0 +1,29 @@
+{
+  "RootObject": {
+    "__guid": "23ccf3d9-1bfe-4ef9-bf2a-9a2b234c9f7a",
+    "__version": 2,
+    "Name": "backpack_1",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "fixture",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Dxura.RP.Game.BaseEntity",
+        "__guid": "8d60ed00-cc26-472b-9f05-10041385dc01",
+        "__enabled": true
+      }
+    ],
+    "Children": [],
+    "__variables": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

@@ -1,47 +1,47 @@
 {
   "LocalAssetBrowser.History": {
     "Value": "[\u0022E:\\\\S\\u0026box Addons\\\\SimpleRP_Properties\\\\Assets\u0022,\u0022E:\\\\S\\u0026box Addons\\\\SimpleRP_Properties\\\\Assets\\\\scripts\\\\ui\u0022,\u0022E:\\\\S\\u0026box Addons\\\\SimpleRP_Properties\\\\Assets\\\\scripts\u0022,\u0022E:\\\\S\\u0026box Addons\\\\SimpleRP_Properties\\\\Assets\\\\scripts\\\\ui\u0022]",
-    "Timeout": 1801003870,
+    "Timeout": 1801093507,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.HistoryIdx": {
     "Value": "3",
-    "Timeout": 1801003870,
+    "Timeout": 1801093507,
     "DeleteAt": 0
   },
   "scenes/main_menu.scene.Viewport0": {
     "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1801003881,
+    "Timeout": 1801098265,
     "DeleteAt": 0
   },
   "SceneView.Viewport0.Settings": {
     "Value": "{\u0022CameraPosition\u0022:\u002252.2123375,16.223156,-14.812273\u0022,\u0022CameraRotation\u0022:\u0022-0.00074198941,-0.0027691389,-0.258817971,0.9659217\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
-    "Timeout": 1801003881,
+    "Timeout": 1801098265,
     "DeleteAt": 0
   },
   "editor.openscenes": {
     "Value": "[\u0022scenes/main_menu.scene\u0022]",
-    "Timeout": 1801010846,
+    "Timeout": 1801098266,
     "DeleteAt": 0
   },
   "editor.activescene": {
-    "Value": "\u0022scenes/game.scene\u0022",
-    "Timeout": 1801010846,
+    "Value": "\u0022scenes/main_menu.scene\u0022",
+    "Timeout": 1801098266,
     "DeleteAt": 0
   },
   "Window.SboxSceneEditor.Dock": {
     "Value": "AAAEcHjajVTfT8IwEH73r7jsHfkVDEvGCEJQElEUps91O6Gh9EhbEIx/vC0gjAHTp13vvvu\u002Bu/ZuQXM1E7BEpTnJhle\u002BLnmAMqaEy3HDi0bdQt1rhsGzaSVLJmNMOhRPbWy41gZn8LpP9CDSqNLnNknDuLSe7RGlUUy88WSMpuEdHb0w2KOhK4iZjXzJ\u002BodzwY2x7ifFbYqNOPpvR7\u002BQlqdqMS2FDEbsfSe0UApd6J6jYiqerC1kqwOPbIbpALQFaUycVDEMio7okmThP5LHXdlW2HiDyBSQgZ0rIiVQSQuQ1CQwS9jS2tq3ij7tI2QIj5V3\u002BX9p\u002BinNPi05Qp9NLXWGroNLGBEJfSAsn2i2hKB4c4u5sLtBBC\u002BoaaFizAUOUH2QmrlxzIP1\u002BSp9F6eAIQqMXVkwRJOrGPVgwCTmtxnJhHLrSV3jMex37vgX6tCv\u002B1Ct\u002BFCCoLj12O9uIi\u002BORU/que2FTh7oEMgZigc\u002BnriNu7AOmyJqJR/KtcoNOONcZcX9Blv7wv8ivPoB4Dpxvw==",
-    "Timeout": 1801010846,
+    "Timeout": 1801098266,
     "DeleteAt": 0
   },
   "SceneView.Layout": {
     "Value": "{\u0022Layout\u0022:0,\u0022SplitterState\u0022:[]}",
-    "Timeout": 1801010846,
+    "Timeout": 1801098266,
     "DeleteAt": 0
   },
   "gizmo.settings": {
     "Value": "{\u0022EditMode\u0022:\u0022position\u0022,\u0022Selection\u0022:true,\u0022ViewMode\u0022:\u00223d\u0022,\u0022GizmosEnabled\u0022:true,\u0022GizmoScale\u0022:1,\u0022WorldSpaceGizmos\u0022:false,\u0022GizmoDepthTest\u0022:false,\u0022GizmoRenderDistance\u0022:0,\u0022GridSpacing\u0022:32,\u0022SnapToGrid\u0022:false,\u0022SnapToAngles\u0022:true,\u0022AngleSpacing\u0022:15,\u0022GlobalSpace\u0022:false,\u0022DebugActionGraphs\u0022:false,\u0022DisabledGizmos\u0022:{}}",
-    "Timeout": 1801010847,
+    "Timeout": 1801098267,
     "DeleteAt": 0
   },
   "ProjectSettings.LastCategory": {
